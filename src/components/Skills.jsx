@@ -15,11 +15,17 @@ import MySQLLogo from '../assets/skills/MySQL.svg';
 import GitHubLogo from '../assets/skills/GitHub.svg';
 import VSCodeLogo from '../assets/skills/VSCode.svg';
 
-const SkillTile = ({ label, logo }) => {
+const SkillTile = ({ label, logo, badge }) => {
   return (
-    <div className="group flex items-center gap-4 rounded-3xl border-2 border-orange-400 bg-gradient-to-r from-orange-500 to-orange-400 p-4 transition-all duration-300 hover:border-orange-300 hover:from-orange-400 hover:to-orange-300 hover:-translate-y-2 shadow-lg shadow-orange-500/40 hover:shadow-orange-400/60">
-      <img src={logo} alt={label} className="w-11 h-11 rounded-2xl bg-white/20 p-2 backdrop-blur-sm" />
-      <span className="text-sm font-extrabold text-white tracking-wide">{label}</span>
+    <div className="group flex items-center gap-3.5 rounded-3xl border-2 border-orange-400 bg-gradient-to-r from-orange-500 to-orange-400 p-3.5 transition-all duration-300 hover:border-orange-300 hover:from-orange-400 hover:to-orange-300 hover:-translate-y-1.5 shadow-lg shadow-orange-500/40 hover:shadow-orange-400/60">
+      {logo ? (
+        <img src={logo} alt={label} className="w-11 h-11 shrink-0 rounded-2xl bg-white/20 p-2 backdrop-blur-sm" />
+      ) : (
+        <div className="w-11 h-11 shrink-0 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center text-xs font-black text-white tracking-tight">
+          {badge || label.slice(0, 2).toUpperCase()}
+        </div>
+      )}
+      <span className="text-sm font-extrabold text-white tracking-wide leading-tight">{label}</span>
     </div>
   );
 };
@@ -35,9 +41,9 @@ const SkillCategory = ({ title, skills, index }) => {
     >
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-orange-500 via-transparent to-orange-500 opacity-60"></div>
       <h3 className="text-2xl font-black text-white mb-8 tracking-tight">{title}</h3>
-      <div className="grid grid-cols-1 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
         {skills.map((skill, i) => (
-          <SkillTile key={i} label={skill.label} logo={skill.logo} />
+          <SkillTile key={i} label={skill.label} logo={skill.logo} badge={skill.badge} />
         ))}
       </div>
     </motion.div>
@@ -59,31 +65,60 @@ const Skills = () => {
       skills: [
         { label: 'Java', logo: JavaLogo },
         { label: 'Python', logo: PythonLogo },
-        { label: 'C', logo: CLogo }
-      ]
-    },
-    {
-      title: 'Frontend Development',
-      skills: [
-        { label: 'HTML', logo: HTMLLogo },
-        { label: 'CSS', logo: CSSLogo },
+        { label: 'C', logo: CLogo },
         { label: 'JavaScript', logo: JavaScriptLogo },
-        { label: 'React', logo: ReactLogo }
+        { label: 'TypeScript', badge: 'TS' }
       ]
     },
     {
-      title: 'Backend & Database',
+      title: 'Web Technologies',
       skills: [
+        { label: 'HTML5', logo: HTMLLogo },
+        { label: 'CSS3', logo: CSSLogo },
+        { label: 'React.js', logo: ReactLogo },
         { label: 'Node.js', logo: NodeLogo },
-        { label: 'MongoDB', logo: MongoLogo },
-        { label: 'MySQL', logo: MySQLLogo }
+        { label: 'Socket.IO', badge: 'IO' }
       ]
     },
     {
-      title: 'Tools & Workflow',
+      title: 'Frameworks & Libraries',
       skills: [
+        { label: 'Express.js', badge: 'EX' },
+        { label: 'TensorFlow', badge: 'TF' },
+        { label: 'OpenCV', badge: 'CV' },
+        { label: 'MediaPipe', badge: 'MP' }
+      ]
+    },
+    {
+      title: 'AI Technologies',
+      skills: [
+        { label: 'RAG', badge: 'RAG' },
+        { label: 'Gemini API', badge: 'AI' },
+        { label: 'Generative AI', badge: 'GEN' },
+        { label: 'Computer Vision', badge: 'CV' }
+      ]
+    },
+    {
+      title: 'Backend & Databases',
+      skills: [
+        { label: 'MongoDB', logo: MongoLogo },
+        { label: 'MySQL', logo: MySQLLogo },
+        { label: 'ChromaDB', badge: 'CDB' },
+        { label: 'Cloudinary', badge: 'CLD' }
+      ]
+    },
+    {
+      title: 'Tools & Concepts',
+      skills: [
+        { label: 'Git', badge: 'GIT' },
         { label: 'GitHub', logo: GitHubLogo },
-        { label: 'VS Code', logo: VSCodeLogo }
+        { label: 'VS Code', logo: VSCodeLogo },
+        { label: 'Render', badge: 'RN' },
+        { label: 'Vercel', badge: '▲' },
+        { label: 'Postman', badge: 'PM' },
+        { label: 'Figma', badge: 'FG' },
+        { label: 'REST APIs', badge: 'API' },
+        { label: 'JWT Auth', badge: 'JWT' }
       ]
     }
   ];
@@ -104,7 +139,7 @@ const Skills = () => {
             Languages, Frameworks & Tools
           </h2>
           <p className="text-slate-300 text-base md:text-lg max-w-2xl font-medium leading-relaxed">
-            A modern full-stack toolkit focused on responsive UI, backend services, database design, and productivity essentials.
+            A modern full-stack and Generative AI toolkit focused on responsive UI, backend services, vector &amp; relational databases, computer vision, and deployment workflows.
           </p>
         </div>
 

@@ -93,6 +93,13 @@ const Projects = () => {
 
   const projectsData = [
     {
+      title: 'SmartDoc AI',
+      description: 'An AI-powered PDF assistant that provides context-aware answers with document-based source references, integrating Gemini API and ChromaDB for semantic search and retrieval-augmented generation.',
+      tags: ['RAG', 'Gemini API', 'ChromaDB', 'Generative AI'],
+      github: 'https://github.com/rithikvs/smart_doc',
+      live: 'https://smart-doc-sigma-lake.vercel.app/login'
+    },
+    {
       title: 'E-Commerce Full Stack Website',
       description: 'A professional e-commerce platform for handmade crafts, built with React frontend and Node.js backend with MongoDB.',
       tags: ['React', 'Node.js', 'Express', 'MongoDB'],
@@ -101,15 +108,15 @@ const Projects = () => {
     },
     {
       title: 'Study Hub',
-      description: 'A professional collaborative study platform for students, built with React frontend and Node.js backend with MongoDB.',
-      tags: ['React', 'Node.js', 'Express', 'MongoDB'],
+      description: 'A full-stack collaborative learning platform with study rooms, real-time shared note editing, JWT authentication, room management, and live sync via Socket.IO.',
+      tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.IO', 'JWT'],
       github: 'https://github.com/rithikvs/study',
       live: 'https://study-fwpj.vercel.app/'
     },
     {
       title: 'Air Writing System',
-      description: 'A camera-based application that allows users to write in the air using hand gestures and save notes as images or PDF files without touching the screen.',
-      tags: ['Python', 'OpenCV', 'MediaPipe', 'NumPy', 'Pillow', 'ReportLab'],
+      description: 'A webcam-based virtual writing application using computer vision and gesture recognition to track hand and finger movements, convert them into digital text, and save notes as images or PDF files.',
+      tags: ['Python', 'OpenCV', 'MediaPipe', 'TensorFlow', 'NumPy', 'Pillow', 'ReportLab'],
       github: 'https://github.com/rithikvs/finger-writing-notebook',
       live: 'airwritting.mp4'
     },
@@ -148,10 +155,10 @@ const Projects = () => {
             Work Showcase
           </div>
           <h2 className="text-4xl md:text-6xl font-black text-gray-900 leading-tight mb-6 tracking-tight">
-            Recent Full-Stack Projects
+            Recent Full-Stack &amp; AI Projects
           </h2>
           <p className="text-gray-500 text-base md:text-lg max-w-2xl font-medium leading-relaxed">
-            A selection of modern web applications built using the MERN stack, designed to streamline operations and connect communities.
+            A selection of modern web and AI applications built with the MERN stack, Generative AI (RAG), and computer vision to solve real-world problems.
           </p>
         </div>
 

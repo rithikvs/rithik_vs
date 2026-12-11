@@ -97,7 +97,7 @@ const Achievements = () => {
         },
         {
           title: 'A real-time Indian language communication assistant for the Deaf and hard of hearing',
-          subtitle: 'Developed a real-time communication assistant for Indian sign language translation.',
+          subtitle: 'Voice Bridge: Developed a real-time communication assistant for Indian sign language translation.',
           event: 'THROB 2025',
           institution: 'Kongu Engineering College – THROB 2025',
           year: '2025',

@@ -9,7 +9,7 @@ const Hero = () => {
   const videoRef = useRef(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
-  const roles = ['UI/UX Designer', 'Web Developer', 'Full Stack Developer'];
+  const roles = ['UI/UX Designer', 'Web Developer', 'Full Stack Developer', 'Generative AI Developer'];
   const [roleIndex, setRoleIndex] = useState(0);
   const [displayText, setDisplayText] = useState('');
   const [isDeleting, setIsDeleting] = useState(false);
@@ -152,7 +152,7 @@ const Hero = () => {
               textShadow: '0 3px 10px rgba(0, 0, 0, 0.9)'
             }}
           >
-            B.Tech Student | Passionate about Full-Stack Development | Lifelong Learner | Tech Enthusiast
+            B.Tech IT Student | Full-Stack Development &amp; Generative AI | Lifelong Learner | Tech Enthusiast
           </p>
 
           {/* Buttons */}

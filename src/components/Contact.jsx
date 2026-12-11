@@ -123,7 +123,7 @@ const Contact = () => {
                 GitHub
               </a>
               <a 
-                href="https://linkedin.com/in/rithikvs" 
+                href="https://www.linkedin.com/in/rithik-v-s-519059320" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="px-4 py-2 text-xs font-mono font-bold tracking-widest uppercase bg-black hover:bg-white hover:text-black rounded-full transition-all duration-300 shadow-md"
@@ -131,7 +131,7 @@ const Contact = () => {
                 LinkedIn
               </a>
               <a 
-                href="https://www.linkedin.com/in/rithik-v-s-519059320/" 
+                href="https://leetcode.com/u/Rithik_vs/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="px-4 py-2 text-xs font-mono font-bold tracking-widest uppercase bg-black hover:bg-white hover:text-black rounded-full transition-all duration-300 shadow-md"

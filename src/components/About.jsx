@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
-import stackImage from '../assets/about/image.png';
+import stackImage from '../assets/about/profile.jpg';
 import reactImage from '../assets/about/react.png';
 import nodeImage from '../assets/about/node.png';
 import mongoImage from '../assets/about/mongodb.png';
@@ -17,8 +17,10 @@ const About = () => {
 
   const interests = [
     "Full Stack Development",
-    "Artificial Intelligence",
+    "Object-Oriented Programming",
     "Database Management Systems",
+    "Generative AI",
+    "Artificial Intelligence",
     "Web Application Development",
     "Cloud Technologies"
   ];
@@ -55,7 +57,7 @@ const About = () => {
                 <img 
                   src={stackImage} 
                   alt="Profile" 
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top"
                 />
               </div>
             </div>
@@ -71,7 +73,7 @@ const About = () => {
             I'm <span className="text-black uppercase">Rithik V S</span>
           </h3>
           <p className="text-base md:text-lg font-bold mb-6 leading-relaxed max-w-3xl text-red-50">
-            I am an Information Technology student at Kongu Engineering College with a strong interest in Full Stack Development, Database Management Systems, and Artificial Intelligence.
+            I am an Information Technology student at Kongu Engineering College with skills in programming, Full Stack Development, Database Management Systems, and Generative AI.
           </p>
           <p className="text-sm md:text-base font-semibold mb-8 leading-relaxed max-w-3xl text-red-100">
             My goal is to create modern, user-friendly, and scalable applications that solve real-world problems. I enjoy learning emerging technologies and continuously improving my development skills through projects, certifications, and technical competitions.
